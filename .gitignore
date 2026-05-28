@@ -1,0 +1,55 @@
+HELP.md
+
+# Maven build output
+
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Maven wrapper
+
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Spring profiles / secrets
+
+application-local.yaml
+application-prod.yaml
+
+# Logs
+
+logs/
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+### STS
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code
+
+.vscode/
